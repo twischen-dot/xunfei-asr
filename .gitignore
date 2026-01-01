@@ -1,0 +1,28 @@
+# API 密钥和配置
+config.yaml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# 测试和临时文件
+.pytest_cache/
+*.wav
+*.mp3
+test_audio/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
